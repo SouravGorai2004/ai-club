@@ -1,0 +1,85 @@
+/**
+ * JUDGES & MENTORS — ALL ENTRIES BELOW ARE PLACEHOLDERS. Replace with real people.
+ * `type` is "Judge" or "Mentor" (used by the filter on the page).
+ * Photos: put in /public/assets/judges/ and set photo: "/assets/judges/name.jpg"
+ */
+export const judgesIntro = {
+  label: "Judges & mentors",
+  title: "People who will ask the *hard* questions.",
+  lede: "Industry practitioners, researchers and faculty who evaluate the work, and help you improve it. (Placeholder profiles. Replace in src/content/judges.js.)",
+};
+
+export const judges = [
+  {
+    name: "Judge Name 01",
+    type: "Judge",
+    designation: "Senior Software Engineer",
+    organization: "Company / Organisation (placeholder)",
+    expertise: ["Software architecture", "Machine learning", "Code review"],
+    bio: "Placeholder bio. Two lines on their background and what they look for in a presentation.",
+    quote: "Show me you understand the trade-offs, not just the tool.",
+    photo: "",
+    links: [{ label: "LinkedIn", href: "" }],
+    placeholder: true,
+  },
+  {
+    name: "Judge Name 02",
+    type: "Judge",
+    designation: "Data Scientist",
+    organization: "Company / Organisation (placeholder)",
+    expertise: ["Applied AI", "Data analysis", "Model evaluation"],
+    bio: "Placeholder bio. Describe areas of expertise and experience.",
+    quote: "Placeholder quote: replace with something they actually said.",
+    photo: "",
+    links: [],
+    placeholder: true,
+  },
+  {
+    name: "Judge Name 03",
+    type: "Judge",
+    designation: "Professor, Dept. of CSE",
+    organization: "Institution (placeholder)",
+    expertise: ["Algorithms", "Research methods", "AI ethics"],
+    bio: "Placeholder bio. Add academic background and focus areas.",
+    quote: "Placeholder quote.",
+    photo: "",
+    links: [],
+    placeholder: true,
+  },
+  {
+    name: "Mentor Name 01",
+    type: "Mentor",
+    designation: "Product Manager",
+    organization: "Company / Organisation (placeholder)",
+    expertise: ["Product thinking", "Storytelling", "Pitching"],
+    bio: "Placeholder bio. Helps teams shape a problem into a story that lands.",
+    quote: "Placeholder quote.",
+    photo: "",
+    links: [{ label: "LinkedIn", href: "" }],
+    placeholder: true,
+  },
+  {
+    name: "Mentor Name 02",
+    type: "Mentor",
+    designation: "AECian Alumnus / Alumna",
+    organization: "Company / Organisation (placeholder)",
+    expertise: ["Career guidance", "Interview prep", "Full-stack development"],
+    bio: "Placeholder bio. A graduate of AEC guiding the next generation of AECians.",
+    quote: "Placeholder quote.",
+    photo: "",
+    links: [],
+    placeholder: true,
+  },
+  {
+    name: "Mentor Name 03",
+    type: "Mentor",
+    designation: "UX Designer",
+    organization: "Company / Organisation (placeholder)",
+    expertise: ["UX research", "Design systems", "Presentation design"],
+    bio: "Placeholder bio. Helps teams make their ideas clear and beautiful.",
+    quote: "Placeholder quote.",
+    photo: "",
+    links: [],
+    placeholder: true,
+  },
+];
